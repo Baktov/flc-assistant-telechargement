@@ -38,9 +38,19 @@ l'emportent), puis les compendiums de la partie (textes exacts), puis la mémoir
 officielles), qui peut se tromper. Chaque réponse sur une règle se termine par une ligne
 « Source : … » ; méfie-toi surtout de « de mémoire, à vérifier ».
 
-La lecture détaillée de la fiche est faite pour **D&D 5e**. Pour un autre système, Claude reçoit les
-données brutes du personnage : ça marche, mais moins bien. Le bouton **?** du panneau ouvre l'aide
-complète.
+### Systèmes de jeu pris en charge
+
+| Système | Fiche lue en détail | Tests depuis le panneau |
+| --- | --- | --- |
+| **D&D 5e** | caractéristiques, compétences, sorts, objets, aptitudes | jets, sorts, attaques et aptitudes (🪄) |
+| **Pathfinder 2e / Starfinder 2e** | attributs, rangs de maîtrise, sauvegardes, frappes, sorts, états | compétences, sauvegardes, Perception, frappes (malus d'attaques multiples), dégâts, sorts au rang choisi |
+| **L'Appel de Cthulhu 7e** | seuils ½ et ⅕, Santé mentale, Chance, progression | tests avec difficulté et dés bonus/malus, phase d'amélioration |
+| **Warhammer Fantasy 4e** | caractéristiques, compétences, Blessures, Fortune, Destin, Corruption | compétences, caractéristiques, armes, sorts, prières |
+| **Savage Worlds** | dés de traits, Parade, Résistance, Blessures, jetons, Secoué | attributs, compétences, armes, pouvoirs, dégâts |
+| **Shadowrun 6e** | attributs, réserves de dés, moniteurs, Atout | jets de réserve en d6 (succès sur 5 et 6) |
+
+Les tests ouvrent la fenêtre de test du système lui-même (sauf Shadowrun). Pour un autre système,
+Claude reçoit les données brutes du personnage : ça marche, mais moins bien.
 
 ## Ce qu'il te faut
 
