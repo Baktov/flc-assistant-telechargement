@@ -33,6 +33,11 @@ Les numéros de version se lisent ainsi : `8.0.0.5-a` = FLC 8.0.0, version n° 5
 | **Lancer des dés, changer tes réglages** | Boutons 🎲 et ⚙, avec la visibilité du jet (public, MJ, aveugle…). **Rien ne se fait sans ton clic**, sauf les dés si tu coches « Dés sans clic ». |
 | **Suivre la partie** (au choix) | 🔔 alertes (ton tour, PV, concentration…), 🎯 conseil à ton tour, 📜 journal de séance et compte rendu. |
 
+**D'où viennent les règles :** d'abord les règles maison écrites dans les journaux cochés (elles
+l'emportent), puis les compendiums de la partie (textes exacts), puis la mémoire de Claude (règles
+officielles), qui peut se tromper. Chaque réponse sur une règle se termine par une ligne
+« Source : … » ; méfie-toi surtout de « de mémoire, à vérifier ».
+
 La lecture détaillée de la fiche est faite pour **D&D 5e**. Pour un autre système, Claude reçoit les
 données brutes du personnage : ça marche, mais moins bien. Le bouton **?** du panneau ouvre l'aide
 complète.
@@ -114,7 +119,7 @@ FLC Assistant sait utiliser à la place.
 | Message ou problème | Que faire |
 | --- | --- |
 | « Impossible de lancer Claude Code » | Tu es en mode Abonnement mais Claude Code n'est pas installé ou pas trouvé : vérifie que `claude` marche dans un terminal, puis relance FLC Assistant. Sans abonnement, choisis **Clé d'API**. |
-| « Claude Code n'est pas connecté » | Claude Code a été trouvé (souvent celui de l'application de bureau) mais n'est pas connecté hors de l'application : installe la commande `claude` ([claude.com/claude-code](https://claude.com/claude-code)), tape `claude` dans un terminal, connecte-toi, relance FLC Assistant. |
+| « Claude Code n'est pas connecté » ou « introuvable » | Clique sur **🔑 Se connecter à Claude Code**, sous le message : après une confirmation de Windows, il ouvre la connexion, ou lance l'installateur officiel si Claude Code n'est pas installé. Sinon, à la main : Claude Code a été trouvé (souvent celui de l'application de bureau) mais n'est pas connecté hors de l'application : installe la commande `claude` ([claude.com/claude-code](https://claude.com/claude-code)), tape `claude` dans un terminal, connecte-toi, relance FLC Assistant. |
 | Claude Code renvoie une erreur | Souvent une connexion expirée ou un quota atteint : lance `claude` dans un terminal pour voir le message. |
 | « Pas d'accès à l'API » | Mode Clé d'API sans clé trouvée : suis « Sans abonnement : compte API », puis relance. |
 | « L'API a refusé… crédit » | Crédits épuisés ou limite atteinte : recharge-les dans la Claude Console. |
