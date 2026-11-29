@@ -31,6 +31,7 @@ Les numéros de version se lisent ainsi : `8.0.0.5-a` = FLC 8.0.0, version n° 5
 | **Voir la table et le combat** | Tel que ton compte le voit : les autres joueurs, l'ordre du combat et le tour actuel, les adversaires visibles et leur distance, tes cibles. Rien de caché. |
 | **Lancer un sort, attaquer, utiliser une aptitude** | « Je lance une boule de feu sur l'ogre » : il vérifie (sort préparé, emplacement, ton tour, distance), te demande des précisions si besoin, puis propose un bouton 🪄 qui fait comme un clic sur ta fiche. |
 | **Lancer des dés, changer tes réglages** | Boutons 🎲 et ⚙, avec la visibilité du jet (public, MJ, aveugle…). **Rien ne se fait sans ton clic**, sauf les dés si tu coches « Dés sans clic ». |
+| **Liens vers la partie** | Les personnages, objets, sorts, journaux et entrées de compendium cités deviennent des liens 📄 qui ouvrent la vraie fiche dans Foundry (si ton compte a le droit de la voir) ; les images, des liens 🖼. |
 | **Suivre la partie** (au choix) | 🔔 alertes (ton tour, PV, concentration…), 🎯 conseil à ton tour, 📜 journal de séance et compte rendu. |
 
 **D'où viennent les règles :** d'abord les règles maison écrites dans les journaux cochés (elles
